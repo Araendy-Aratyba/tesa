@@ -72,5 +72,5 @@ end
 group :test do
   # Browser-backed RSpec system specs for Hotwire interactions
   gem "capybara", "~> 3.40"
-  gem "selenium-webdriver", "~> 4.53"
+  gem "selenium-webdriver", "~> 4.54"
 end
